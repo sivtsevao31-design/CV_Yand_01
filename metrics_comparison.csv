@@ -1,0 +1,3 @@
+model,dataset,num_classes,mAP_50_95,mAP50,mAP75,latency_ms_per_image,fps,checkpoint,inference_images_dir,inference_video,notes
+FCOS,Minecraft,18,0.319,0.446,0.377,32.179,31.076,artifacts/fcos/best_coco_bbox_mAP_epoch_10.pth,artifacts/inference/fcos,artifacts/videos/fcos_inference.mp4,Лучший checkpoint получен после дообучения в текущем Colab runtime.
+YOLOv8s,Minecraft,18,0.338,0.471,,5.9,169.5,не восстановлен в текущем runtime,не восстановлен в текущем runtime,не восстановлен в текущем runtime,Метрики взяты из ранее собранных README/report артефактов.
